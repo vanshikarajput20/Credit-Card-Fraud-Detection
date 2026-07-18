@@ -1,0 +1,16 @@
+paths:
+  raw_data: "data/raw/creditcard.csv"
+  processed_data_dir: "data/processed/"
+  model_dir: "models/"
+  report_dir: "reports/"
+  log_dir: "logs/"
+
+model:
+  random_state: 42
+  test_size: 0.2
+  cv_folds: 5
+  sampling_strategy: "smote" # Options: smote, undersampling, none
+  
+api:
+  host: "0.0.0.0"
+  port: 8000
